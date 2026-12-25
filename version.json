@@ -1,9 +1,9 @@
 {
-  "version": "1.10.12",
-  "url": "https://github.com/duyoven/xep-laser-dl/releases/download/v1.10.12/XepLaser-DuysOven.exe",
-  "notes": "Hướng dẫn sử dụng mới, có ảnh chụp từng bước:\n• Bấm nút «❓ Hướng dẫn» ở góc phải trên: trang hướng dẫn mở trong trình duyệt, không cần mạng.\n• 14 mục: xếp bản vẽ, đọc kết quả, tối ưu đường cắt, tôn vụn, mẫu xếp, thư viện, kho bản vẽ, bản vẽ đã quét, bản vẽ 3D, gom bản vẽ, phiên, chi phí, gặp lỗi.\n\nBấm «Yes»: app tải bản mới, tự thay rồi tự mở lại.\n\n⚠ Bản 1.10.0 trở về trước KHÔNG tự cập nhật được: bấm «No» rồi chép tay bản mới một lần.",
-  "sha256": "1069711484f35ec0d7646c8f6b7391a8754d0fbae3cf1f90d340b338e603c381",
-  "mac_page": "https://github.com/duyoven/xep-laser-dl/releases/tag/v1.10.12",
-  "mac_url": "https://github.com/duyoven/xep-laser-dl/releases/download/v1.10.12/DuyNest-Pro-1.10.12-mac.zip",
-  "mac_sha256": "a0a8f2e0bbce2fbf51949ad49210ec750e74eb8a3021e3df9c66bd8e83310002"
+  "version": "1.11.0",
+  "url": "https://github.com/duyoven/xep-laser-dl/releases/download/v1.11.0/XepLaser-DuysOven.exe",
+  "notes": "Nối Ember:\n• App tự xếp tấm tham khảo cho Lệnh sản xuất có File CAD, gửi số tấm, % dùng tấm về ô Định mức của lệnh trên Ember.\n• Nút «🔗 Bản vẽ Ember» cạnh «Bản vẽ đã quét»: lấy File CAD trong Thư viện bản vẽ Ember về tab Xếp.\n• Ember thấy danh mục Kho bản vẽ của app.\n\nBấm «Yes»: app tải bản mới, tự thay rồi tự mở lại.\n\n⚠ Bản 1.10.0 trở về trước KHÔNG tự cập nhật được: bấm «No» rồi chép tay bản mới một lần.",
+  "sha256": "f47590f2c8e73694871b6106d1342dfd2b28c6781a3afc28d9c84f0358ba387f",
+  "mac_page": "https://github.com/duyoven/xep-laser-dl/releases/tag/v1.11.0",
+  "mac_url": "https://github.com/duyoven/xep-laser-dl/releases/download/v1.11.0/DuyNest-Pro-1.11.0-mac.zip",
+  "mac_sha256": "f176ae95ecb361eb1833b34ec43031a3f8fc6ab8e580d9306da291c34f811b1d"
 }
